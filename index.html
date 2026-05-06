@@ -1,0 +1,1192 @@
+<!DOCTYPE html>
+<!-- saved from url=(0076)file:///C:/Users/LuisJoseMarcanoMenen/Downloads/ruegen_reiseplan_2026_2.html -->
+<html lang="de"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rügen Reise 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com/">
+<link href="./index_files/css2" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{
+  --bg:#080F0A;--bg2:#0D1610;--bg3:#121E14;--surface:#172019;
+  --border:rgba(74,200,120,0.1);--border2:rgba(74,200,120,0.22);
+  --text:#E8F2EA;--muted:#7A9E82;--faint:#2E4A34;
+  --g1:#4AC878;--g1-dim:rgba(74,200,120,0.12);
+  --g2:#2D8A50;--g3:#1A5C33;--g4:#0F3D22;
+  --gold:#C8A84A;--gold-dim:rgba(200,168,74,0.12);
+  --teal:#3ABFA0;--teal-dim:rgba(58,191,160,0.12);
+  --moss:#8AB87A;--moss-dim:rgba(138,184,122,0.12);
+  --coral:#D07860;--coral-dim:rgba(208,120,96,0.12);
+  --violet:#8878D8;--violet-dim:rgba(136,120,216,0.12);
+}
+html{scroll-behavior:smooth}
+body{font-family:'Instrument Sans',sans-serif;background:var(--bg);color:var(--text);font-size:15px;line-height:1.6;min-height:100vh;overflow-x:hidden;}
+
+/* ── HERO ── */
+.hero{min-height:100vh;display:flex;flex-direction:column;justify-content:center;padding:80px 48px;position:relative;overflow:hidden;}
+.hero-bg{position:absolute;inset:0;background:radial-gradient(ellipse 70% 60% at 75% 15%,rgba(45,138,80,0.18) 0%,transparent 55%),radial-gradient(ellipse 50% 50% at 5% 75%,rgba(74,200,120,0.08) 0%,transparent 55%);}
+.hero-grid{position:absolute;inset:0;background-image:linear-gradient(rgba(74,200,120,0.04) 1px,transparent 1px),linear-gradient(90deg,rgba(74,200,120,0.04) 1px,transparent 1px);background-size:80px 80px;}
+.hero-dots{position:absolute;inset:0;background-image:radial-gradient(rgba(74,200,120,0.07) 1px,transparent 1px);background-size:32px 32px;background-position:16px 16px;}
+.hero-inner{max-width:1100px;margin:0 auto;position:relative;z-index:1;width:100%;}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-family:'Syne',sans-serif;font-size:11px;font-weight:600;letter-spacing:0.16em;text-transform:uppercase;color:var(--g1);margin-bottom:28px;}
+.eyebrow-line{width:36px;height:1px;background:linear-gradient(90deg,var(--g1),transparent);}
+h1{font-family:'Syne',sans-serif;font-size:clamp(48px,7vw,90px);font-weight:800;line-height:0.92;letter-spacing:-0.03em;margin-bottom:32px;}
+h1 .dim{color:var(--faint);}
+h1 .accent{color:var(--g1);text-shadow:0 0 60px rgba(74,200,120,0.3);}
+h1 .white{color:var(--text);}
+.hero-meta{display:flex;gap:28px;flex-wrap:wrap;margin-bottom:52px;}
+.meta-item{display:flex;align-items:center;gap:8px;font-size:13px;color:var(--muted);}
+.meta-dot{width:5px;height:5px;border-radius:50%;background:var(--g1);box-shadow:0 0 8px rgba(74,200,120,0.5);}
+
+/* ── HERO NAV BUTTONS ── */
+.hero-stats-row{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:36px;}
+.hstat-pill{background:rgba(74,200,120,0.06);border:1px solid rgba(74,200,120,0.15);border-radius:10px;padding:10px 18px;display:flex;flex-direction:column;gap:2px;}
+.hstat-val{font-family:'Syne',sans-serif;font-size:18px;font-weight:700;color:var(--g1);line-height:1;letter-spacing:-0.02em;}
+.hstat-lbl{font-size:10px;color:var(--muted);font-weight:500;text-transform:uppercase;letter-spacing:0.06em;}
+.hero-tabs{display:flex;gap:10px;flex-wrap:wrap;}
+.hero-tab{display:flex;align-items:center;gap:10px;padding:11px 20px;border-radius:40px;cursor:pointer;text-decoration:none;font-size:13px;font-weight:500;font-family:'Instrument Sans',sans-serif;transition:all 0.25s;border:1px solid var(--border);color:var(--muted);background:var(--bg3);}
+.hero-tab:hover{border-color:var(--g1);background:var(--g1-dim);transform:translateY(-2px);box-shadow:0 8px 24px rgba(74,200,120,0.12);color:var(--text);}
+.hero-tab.active{border-color:var(--g1);background:var(--g1-dim);color:var(--g1);}
+.ht-label{font-size:10px;color:var(--muted);display:block;}
+.ht-name{display:block;font-weight:500;}
+
+/* ── STICKY NAV ── */
+.sticky-nav{position:sticky;top:0;z-index:200;background:rgba(8,15,10,0.92);backdrop-filter:blur(20px);border-bottom:1px solid var(--border);}
+.nav-inner{max-width:1100px;margin:0 auto;display:flex;align-items:center;gap:6px;overflow-x:auto;padding:10px 48px;}
+.nav-inner::-webkit-scrollbar{display:none;}
+.nav-logo{font-family:'Syne',sans-serif;font-size:13px;font-weight:800;color:var(--g1);margin-right:16px;flex-shrink:0;letter-spacing:-0.01em;}
+.nav-btn{display:flex;align-items:center;gap:6px;padding:7px 16px;border-radius:24px;cursor:pointer;font-size:12px;font-weight:500;font-family:'Instrument Sans',sans-serif;border:1px solid transparent;color:var(--muted);transition:all 0.15s;white-space:nowrap;background:none;}
+.nav-btn:hover{color:var(--text);background:var(--bg3);border-color:var(--border);}
+.nav-btn.active{color:var(--g1);background:var(--g1-dim);border-color:rgba(74,200,120,0.3);}
+
+/* ── PAGES ── */
+.page{display:none;}.page.active{display:block;}
+.sections{max-width:1100px;margin:0 auto;padding:0 48px 100px;}
+
+/* ── PAGE HEADER ── */
+.page-hdr{padding:56px 0 36px;border-bottom:1px solid var(--border);margin-bottom:44px;}
+.page-hdr-label{font-size:11px;font-weight:600;letter-spacing:0.14em;text-transform:uppercase;color:var(--muted);margin-bottom:8px;}
+.page-hdr-title{font-family:'Syne',sans-serif;font-size:clamp(30px,4vw,48px);font-weight:800;letter-spacing:-0.025em;line-height:1;color:var(--text);margin-bottom:8px;}
+.page-hdr-title .acc{color:var(--g1);}
+.page-hdr-sub{font-size:14px;color:var(--muted);}
+
+/* ── ROUTE BAR ── */
+.route-bar{background:var(--bg2);border:1px solid var(--border);border-radius:16px;padding:28px 32px;margin-bottom:28px;position:relative;overflow:hidden;}
+.route-bar::before{content:'';position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,transparent,var(--g2),var(--g1),var(--g2),transparent);}
+.route-title{font-family:'Syne',sans-serif;font-size:18px;font-weight:700;margin-bottom:22px;}
+.route-steps{display:flex;align-items:center;flex-wrap:wrap;gap:0;}
+.rs{text-align:center;padding:0 4px;}
+.rs-flag{font-size:16px;margin-bottom:2px;}
+.rs-city{font-size:12px;font-weight:600;color:var(--text);}
+.rs-date{font-size:10px;color:var(--faint);}
+.rs-arr{display:flex;flex-direction:column;align-items:center;padding:0 10px;color:var(--g2);font-size:14px;}
+.rs-dist{font-size:9px;color:var(--faint);}
+
+/* ── STOP CARDS (Plan de Viaje) ── */
+.stop-card{background:var(--bg2);border:1px solid var(--border);border-radius:16px;overflow:hidden;margin-bottom:12px;transition:all 0.2s;}
+.stop-card:hover{border-color:var(--border2);box-shadow:0 4px 24px rgba(0,0,0,0.25);transform:translateY(-1px);}
+.stop-card.open{transform:none;box-shadow:none;}
+.stop-card:hover{border-color:var(--border2);}
+.stop-head{display:flex;align-items:stretch;cursor:pointer;}
+.stop-accent{width:4px;flex-shrink:0;}
+.stop-badge{width:60px;flex-shrink:0;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:14px 8px;border-right:1px solid var(--border);}
+.stop-num{font-family:'Syne',sans-serif;font-size:22px;font-weight:800;line-height:1;}
+.stop-flag{font-size:15px;margin-top:3px;}
+.stop-main{flex:1;padding:16px 20px;}
+.stop-name{font-family:'Syne',sans-serif;font-size:18px;font-weight:700;margin-bottom:3px;}
+.stop-sub{font-size:12px;color:var(--muted);}
+.stop-meta{display:flex;align-items:center;gap:8px;margin-top:6px;}
+.date-pill{font-size:11px;padding:3px 10px;border-radius:16px;font-weight:500;}
+.stop-right{padding:14px 18px;display:flex;flex-direction:column;align-items:flex-end;justify-content:center;gap:4px;flex-shrink:0;}
+.nights-val{font-family:'Syne',sans-serif;font-size:22px;font-weight:800;}
+.nights-lbl{font-size:10px;color:var(--muted);}
+.chevron{width:16px;height:16px;border-right:1.5px solid var(--muted);border-bottom:1.5px solid var(--muted);transform:rotate(45deg);transition:transform 0.25s;margin-top:4px;}
+.click-hint{font-size:10px;color:var(--faint);letter-spacing:0.06em;text-transform:uppercase;font-weight:500;margin-bottom:4px;transition:color 0.2s;}
+.stop-card:hover .click-hint,.day-card:hover .click-hint{color:var(--muted);}
+.stop-card.open .click-hint,.day-card.open .click-hint{display:none;}
+.stop-card.open .chevron{transform:rotate(-135deg);margin-top:-4px;}
+.stop-body{display:none;padding:22px;border-top:1px solid var(--border);}
+.stop-card.open .stop-body{display:block;}
+.stop-body{animation:fadeUp 0.3s ease both;}
+@keyframes bodyFade{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:translateY(0)}}
+.stop-card.open .stop-body{animation:bodyFade 0.25s ease both;}
+.day-card.open .day-body{animation:bodyFade 0.25s ease both;}
+
+/* ── CARDS GRID ── */
+.cards-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:10px;margin-bottom:12px;}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:16px;transition:border-color 0.2s;}
+.card:hover{border-color:var(--border2);}
+.card-icon{font-size:18px;margin-bottom:8px;}
+.card-title{font-size:13px;font-weight:600;margin-bottom:4px;color:var(--text);}
+.card-desc{font-size:12px;color:var(--muted);line-height:1.55;}
+.card-tag{display:inline-block;margin-top:8px;font-size:10px;font-weight:600;letter-spacing:0.05em;text-transform:uppercase;padding:2px 8px;border-radius:10px;}
+
+/* ── WANDER CARDS ── */
+.wander-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:10px;margin-bottom:12px;}
+.wander-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px;position:relative;transition:border-color 0.2s;}
+.wander-card:hover{border-color:var(--border2);}
+.wander-name{font-size:13px;font-weight:600;color:var(--text);margin-bottom:6px;padding-right:52px;}
+.wander-stats{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:5px;}
+.wstat{font-size:11px;color:var(--muted);}
+.wander-desc{font-size:12px;color:var(--muted);line-height:1.5;}
+.diff{position:absolute;top:12px;right:12px;font-size:10px;font-weight:600;padding:2px 8px;border-radius:10px;}
+.easy{background:var(--g1-dim);color:var(--g1);}
+.mid{background:var(--gold-dim);color:var(--gold);}
+.hard{background:var(--coral-dim);color:var(--coral);}
+.rest{background:var(--teal-dim);color:var(--teal);}
+
+/* ── CAR NOTE ── */
+.car-note{background:var(--bg3);border-left:3px solid var(--gold);border-radius:0 10px 10px 0;padding:12px 16px;font-size:13px;color:var(--muted);line-height:1.6;margin-top:8px;}
+.car-note strong{color:var(--text);font-weight:500;}
+
+/* ── SUBHEAD ── */
+.sub-title{font-size:11px;font-weight:600;letter-spacing:0.1em;text-transform:uppercase;color:var(--moss);margin:18px 0 10px;display:flex;align-items:center;gap:10px;}
+.sub-title::after{content:'';flex:1;height:1px;background:var(--border);}
+
+/* ── DIVIDER ── */
+.divider{border:none;border-top:1px solid var(--border);margin:52px 0 0;}
+
+/* ── REGION HEADER ── */
+.region-hdr{display:flex;align-items:flex-end;gap:16px;margin-bottom:24px;padding-bottom:16px;border-bottom:1px solid var(--border);}
+.region-num{font-family:'Syne',sans-serif;font-size:60px;font-weight:800;line-height:1;color:var(--faint);letter-spacing:-0.04em;flex-shrink:0;}
+.region-lbl{font-size:10px;font-weight:600;letter-spacing:0.12em;text-transform:uppercase;color:var(--muted);margin-bottom:3px;}
+.region-name{font-family:'Syne',sans-serif;font-size:26px;font-weight:800;letter-spacing:-0.02em;line-height:1;}
+.region-dates{font-size:13px;color:var(--muted);margin-top:4px;}
+
+/* ── DAY CARDS ── */
+.day-card{background:var(--bg2);border:1px solid var(--border);border-radius:16px;overflow:hidden;margin-bottom:12px;transition:all 0.2s;}
+.day-card:hover{border-color:var(--border2);box-shadow:0 4px 24px rgba(0,0,0,0.25);transform:translateY(-1px);}
+.day-card.open{transform:none;box-shadow:none;}
+.day-card:hover{border-color:var(--border2);}
+.day-head{display:flex;align-items:stretch;cursor:pointer;}
+.day-date-col{width:66px;flex-shrink:0;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:14px 6px;border-right:1px solid var(--border);text-align:center;}
+.day-dow{font-size:10px;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;color:var(--muted);}
+.day-num{font-family:'Syne',sans-serif;font-size:28px;font-weight:800;color:var(--text);line-height:1;}
+.day-mon{font-size:10px;color:var(--muted);}
+.day-main-col{flex:1;padding:16px 20px;}
+.day-title{font-size:15px;font-weight:600;color:var(--text);margin-bottom:3px;}
+.day-sub{font-size:12px;color:var(--muted);}
+.day-right-col{padding:14px 18px;display:flex;flex-direction:column;align-items:flex-end;justify-content:center;gap:6px;flex-shrink:0;}
+.diff-pill{font-size:10px;font-weight:600;padding:3px 10px;border-radius:16px;white-space:nowrap;}
+.day-body{display:none;padding:22px;border-top:1px solid var(--border);}
+.day-card.open .day-body{display:block;}
+.day-card.open .chevron{transform:rotate(-135deg);margin-top:-4px;}
+
+/* ── STATS BAR ── */
+.stats-bar{display:flex;gap:0;border:1px solid var(--border);border-radius:10px;overflow:hidden;margin-bottom:16px;}
+.sbar-item{flex:1;padding:12px;text-align:center;border-right:1px solid var(--border);}
+.sbar-item:last-child{border-right:none;}
+.sbar-val{font-family:'Syne',sans-serif;font-size:18px;font-weight:700;color:var(--g1);line-height:1;}
+.sbar-lbl{font-size:10px;color:var(--muted);text-transform:uppercase;letter-spacing:0.06em;margin-top:2px;}
+
+/* ── HIKE DESC ── */
+.hike-desc{font-size:13px;color:var(--muted);line-height:1.7;margin-bottom:16px;}
+
+/* ── TIPS 2-COL ── */
+.tips-2col{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:14px;}
+.tip-sm{background:var(--surface);border-radius:8px;padding:10px 12px;}
+.tip-sm-lbl{font-size:10px;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;color:var(--g1);margin-bottom:3px;}
+.tip-sm-txt{font-size:12px;color:var(--muted);line-height:1.5;}
+
+/* ── SCHEDULE ── */
+.sched{border:1px solid var(--border);border-radius:10px;overflow:hidden;}
+.sched-row{display:flex;align-items:flex-start;border-bottom:1px solid var(--border);}
+.sched-row:last-child{border-bottom:none;}
+.sched-time{width:52px;flex-shrink:0;padding:10px 6px;text-align:right;font-family:'Syne',sans-serif;font-size:11px;font-weight:700;color:var(--g1);border-right:2px solid var(--g1);background:var(--g1-dim);letter-spacing:-0.01em;}
+.sched-content{padding:10px 14px;flex:1;}
+.sched-ttl{font-size:13px;font-weight:500;color:var(--text);margin-bottom:2px;}
+.sched-det{font-size:11px;color:var(--muted);}
+
+/* ── NOTE BOXES ── */
+.note-box{background:var(--bg3);border-left:3px solid var(--g1);border-radius:0 8px 8px 0;padding:12px 14px;font-size:13px;color:var(--muted);line-height:1.6;margin-top:10px;}
+.note-box strong{color:var(--g1);font-weight:500;}
+.warn-box{background:var(--bg3);border-left:3px solid var(--coral);border-radius:0 8px 8px 0;padding:12px 14px;font-size:13px;color:var(--muted);line-height:1.6;margin-top:8px;}
+.warn-box strong{color:var(--coral);font-weight:500;}
+
+/* ── INFO GRID ── */
+.info-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:10px;}
+.info-card{background:var(--bg2);border:1px solid var(--border);border-radius:12px;padding:16px;}
+.info-card h4{font-size:11px;font-weight:600;letter-spacing:0.1em;text-transform:uppercase;color:var(--muted);margin-bottom:8px;}
+.info-card p{font-size:13px;color:var(--muted);line-height:1.6;}
+.info-card strong{color:var(--text);font-weight:500;}
+
+/* ── BUDGET ── */
+.budget-totals{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:24px;}
+.bt-card{background:var(--bg2);border:1px solid var(--border);border-radius:14px;padding:22px;}
+.bt-label{font-size:11px;color:var(--muted);margin-bottom:6px;}
+.bt-val{font-family:'Syne',sans-serif;font-size:38px;font-weight:800;color:var(--g1);line-height:1;margin-bottom:4px;}
+.bt-sub{font-size:12px;color:var(--muted);}
+.prog-section{background:var(--bg2);border:1px solid var(--border);border-radius:14px;padding:22px;margin-bottom:12px;}
+.prog-row{display:flex;align-items:center;gap:12px;margin-bottom:10px;}
+.prog-row:last-child{margin-bottom:0;}
+.prog-label{font-size:12px;color:var(--muted);min-width:130px;}
+.prog-bg{flex:1;height:6px;background:var(--faint);border-radius:3px;overflow:hidden;}
+.prog-fill{height:100%;border-radius:3px;}
+.prog-val{font-size:12px;font-weight:500;color:var(--text);min-width:55px;text-align:right;}
+.acc-table{background:var(--bg2);border:1px solid var(--border);border-radius:14px;overflow:hidden;margin-bottom:12px;}
+.acc-head{display:grid;grid-template-columns:1fr auto auto;padding:10px 16px;background:var(--surface);border-bottom:1px solid var(--border);}
+.acc-head span{font-size:10px;font-weight:600;letter-spacing:0.1em;text-transform:uppercase;color:var(--muted);}
+.acc-row{display:grid;grid-template-columns:1fr auto auto;padding:12px 16px;border-bottom:1px solid var(--border);align-items:center;}
+.acc-row:last-child{border-bottom:none;}
+.acc-city{font-size:13px;font-weight:500;color:var(--text);}
+.acc-detail{font-size:11px;color:var(--muted);margin-top:2px;}
+.acc-nights{font-size:12px;color:var(--muted);text-align:center;padding:0 12px;}
+.acc-price{font-size:13px;font-weight:500;color:var(--text);text-align:right;}
+.acc-total{background:var(--g1-dim);display:grid;grid-template-columns:1fr auto auto;padding:12px 16px;}
+.acc-total span{font-size:13px;font-weight:600;color:var(--g1);}
+.act-table{background:var(--bg2);border:1px solid var(--border);border-radius:14px;overflow:hidden;margin-bottom:12px;}
+.act-row{display:flex;padding:12px 16px;border-bottom:1px solid var(--border);gap:16px;}
+.act-row:last-child{border-bottom:none;}
+.act-info{flex:1;}
+.act-name{font-size:13px;font-weight:500;color:var(--text);margin-bottom:2px;}
+.act-note{font-size:11px;color:var(--muted);}
+.act-price{font-size:13px;font-weight:500;color:var(--text);flex-shrink:0;}
+.costs-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:12px;}
+.cost-card{background:var(--bg2);border:1px solid var(--border);border-radius:12px;padding:16px;}
+.cost-title{font-size:13px;font-weight:600;color:var(--text);margin-bottom:10px;}
+.cost-line{display:flex;justify-content:space-between;font-size:12px;color:var(--muted);padding:4px 0;border-bottom:1px solid var(--border);}
+.cost-line:last-child{border-bottom:none;color:var(--text);font-weight:500;}
+.budget-tips{display:flex;flex-direction:column;gap:8px;margin-top:4px;}
+.budget-tip{background:var(--bg2);border:1px solid var(--border);border-radius:8px;padding:12px 16px;font-size:13px;color:var(--muted);line-height:1.6;border-left:3px solid;}
+.summary-table{background:var(--bg2);border:1px solid var(--border);border-radius:14px;overflow:hidden;margin-top:12px;}
+.sum-row{display:flex;justify-content:space-between;padding:12px 18px;border-bottom:1px solid var(--border);font-size:13px;}
+.sum-label{color:var(--muted);}
+.sum-val{color:var(--text);font-weight:500;}
+.sum-total{background:var(--g1-dim);display:flex;justify-content:space-between;align-items:center;padding:16px 18px;}
+.sum-total-label{font-size:14px;font-weight:600;color:var(--g1);}
+.sum-total-val{font-family:'Syne',sans-serif;font-size:26px;font-weight:800;color:var(--g1);}
+.sum-pp{background:var(--surface);display:flex;justify-content:space-between;align-items:center;padding:12px 18px;}
+.sum-pp-label{font-size:12px;color:var(--muted);}
+.sum-pp-val{font-family:'Syne',sans-serif;font-size:18px;font-weight:700;color:var(--text);}
+
+/* ── FOOTER ── */
+footer{border-top:1px solid var(--border);text-align:center;padding:40px 48px;font-size:12px;color:var(--faint);}
+footer strong{color:var(--muted);}
+
+/* ── ANIMATIONS ── */
+@keyframes fadeUp{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:translateY(0)}}
+.hero-inner>*{animation:fadeUp 0.7s ease both;}
+.eyebrow{animation-delay:0.1s}h1{animation-delay:0.22s}.hero-meta{animation-delay:0.32s}.hero-stats-row{animation-delay:0.42s;opacity:0;transform:translateY(20px);transition:opacity 0.7s,transform 0.7s;}.hero-tabs{animation-delay:0.55s}
+.section-anim{opacity:0;transform:translateY(20px);transition:opacity 0.5s,transform 0.5s;}
+.section-anim.visible{opacity:1;transform:translateY(0);}
+@keyframes glow{0%,100%{text-shadow:0 0 40px rgba(74,200,120,0.25)}50%{text-shadow:0 0 80px rgba(74,200,120,0.45)}}
+h1 .accent{animation:glow 4s ease-in-out infinite;}
+
+@media(max-width:700px){
+  .hero{padding:52px 20px;}
+  .nav-inner{padding:10px 16px;}
+  .sections{padding:0 20px 80px;}
+  h1{font-size:44px;}
+  .tips-2col,.wander-grid,.cards-grid,.budget-totals,.costs-grid{grid-template-columns:1fr;}
+  .route-steps{flex-direction:column;align-items:flex-start;gap:4px;}
+  .rs-arr{transform:rotate(90deg);padding:4px 0;}
+  .hero-tabs{gap:6px;flex-wrap:wrap;}
+  .hero-tab{padding:9px 14px;font-size:12px;flex:1;min-width:calc(50% - 6px);justify-content:center;}
+  .ht-label{display:none;}
+  .acc-row,.acc-head,.acc-total{grid-template-columns:1fr auto auto!important;}
+  .acc-row>div:nth-child(3){display:none;}
+  .acc-head span:nth-child(3){display:none;}
+}
+
+/* ── COUNTER ANIMATION ── */
+.count-anim{display:inline-block;}
+
+/* ── PAGE TRANSITION ── */
+.page{display:none;opacity:0;}
+.page.active{display:block;animation:pageIn 0.3s ease forwards;}
+@keyframes pageIn{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+
+/* ── GLASSMORPHISM OPEN CARD ── */
+.stop-card.open{
+  border-color:rgba(74,200,120,0.3)!important;
+  box-shadow:0 0 0 1px rgba(74,200,120,0.1),0 8px 40px rgba(0,0,0,0.3),inset 0 1px 0 rgba(74,200,120,0.08);
+  background:linear-gradient(135deg,rgba(74,200,120,0.04) 0%,var(--bg2) 100%)!important;
+}
+.day-card.open{
+  border-color:rgba(74,200,120,0.3)!important;
+  box-shadow:0 0 0 1px rgba(74,200,120,0.1),0 8px 40px rgba(0,0,0,0.3),inset 0 1px 0 rgba(74,200,120,0.08);
+  background:linear-gradient(135deg,rgba(74,200,120,0.04) 0%,var(--bg2) 100%)!important;
+}
+
+/* ── STAR RATING ── */
+.stars{display:inline-flex;gap:2px;vertical-align:middle;}
+.star{width:12px;height:12px;}
+.star-full path{fill:#C8A84A;}
+.star-partial .star-fill{fill:#C8A84A;}
+.star-empty path{fill:var(--faint);}
+
+/* ── ROUTE TIMELINE ── */
+.route-timeline{
+  display:flex;align-items:center;
+  margin:20px 0 32px;
+  position:relative;
+}
+.rt-stop{
+  display:flex;flex-direction:column;align-items:center;
+  gap:6px;z-index:1;
+}
+.rt-dot{
+  width:10px;height:10px;border-radius:50%;
+  border:2px solid var(--g1);background:var(--bg);
+  transition:all 0.2s;
+}
+.rt-dot.active{background:var(--g1);box-shadow:0 0 10px rgba(74,200,120,0.5);}
+.rt-label{font-size:10px;font-weight:600;color:var(--muted);letter-spacing:0.04em;white-space:nowrap;}
+.rt-date{font-size:9px;color:var(--faint);}
+.rt-line{flex:1;height:1px;background:linear-gradient(90deg,var(--g1),var(--g2));margin:0 2px;margin-bottom:28px;}
+
+/* ── APP FEEL: bottom safe area ── */
+@supports(padding-bottom:env(safe-area-inset-bottom)){
+  footer{padding-bottom:calc(20px + env(safe-area-inset-bottom));}
+}
+
+/* ── SMOOTH OPEN BODY ── */
+.stop-body,.day-body{
+  animation:none;
+}
+.stop-card.open .stop-body,.day-card.open .day-body{
+  animation:bodySlide 0.3s cubic-bezier(0.34,1.56,0.64,1) both;
+}
+@keyframes bodySlide{
+  from{opacity:0;transform:translateY(-8px)}
+  to{opacity:1;transform:translateY(0)}
+}
+
+
+/* ── BOOKING STATUS ── */
+.booking-status{display:inline-flex;align-items:center;gap:4px;font-size:10px;font-weight:600;padding:2px 9px;border-radius:5px;letter-spacing:0.03em;margin-left:6px;}
+.status-paid{background:var(--g1-dim);color:var(--g1);}
+.status-booked{background:var(--gold-dim);color:var(--gold);}
+.status-open{background:var(--coral-dim);color:var(--coral);}
+
+/* ── WEATHER PILLS ── */
+.weather-pill{display:inline-flex;align-items:center;gap:5px;font-size:10px;color:var(--muted);background:var(--bg3);border:1px solid var(--border);border-radius:6px;padding:3px 8px;margin-top:5px;}
+.weather-temp{font-weight:600;color:var(--text);}
+
+/* ── CHECKLIST ── */
+.checklist{display:flex;flex-direction:column;gap:6px;margin-top:4px;}
+.check-item{display:flex;align-items:center;gap:10px;padding:10px 14px;background:var(--bg2);border:1px solid var(--border);border-radius:10px;cursor:pointer;transition:all 0.15s;user-select:none;}
+.check-item:hover{border-color:var(--border2);}
+.check-item.done{background:var(--g1-dim);border-color:rgba(74,200,120,0.2);}
+.check-box{width:18px;height:18px;border-radius:5px;border:1.5px solid var(--muted);flex-shrink:0;display:flex;align-items:center;justify-content:center;transition:all 0.15s;}
+.check-item.done .check-box{background:var(--g1);border-color:var(--g1);}
+.check-tick{width:10px;height:10px;border-right:2px solid #fff;border-bottom:2px solid #fff;transform:rotate(45deg) translate(-1px,-2px);display:none;}
+.check-item.done .check-tick{display:block;}
+.check-label{font-size:13px;color:var(--text);flex:1;}
+.check-item.done .check-label{color:var(--muted);text-decoration:line-through;}
+.check-tag{font-size:10px;font-weight:600;padding:2px 8px;border-radius:5px;}
+.check-section-title{font-size:10px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--muted);margin:16px 0 8px;padding-bottom:6px;border-bottom:1px solid var(--border);}
+
+/* ── EMERGENCY SECTION ── */
+.emergency-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:12px;}
+.emerg-card{background:var(--bg2);border:1px solid var(--border);border-radius:10px;padding:14px 16px;}
+.emerg-num{font-family:'Syne',sans-serif;font-size:20px;font-weight:700;color:var(--coral);letter-spacing:-0.01em;margin-bottom:2px;}
+.emerg-lbl{font-size:10px;font-weight:600;letter-spacing:0.06em;text-transform:uppercase;color:var(--muted);}
+.emerg-detail{font-size:11px;color:var(--muted);margin-top:4px;line-height:1.5;}
+
+/* ── QUOTE IN FOOTER ── */
+.footer-quote{font-style:italic;font-size:13px;color:var(--muted);text-align:center;padding:20px 48px 8px;border-top:1px solid var(--border);letter-spacing:0.02em;}
+.footer-stops{display:flex;align-items:center;justify-content:center;gap:8px;padding:12px 48px 20px;font-size:11px;color:var(--faint);}
+.footer-stop-dot{width:8px;height:8px;border-radius:50%;background:var(--g1);}
+.footer-stop-line{width:20px;height:1px;background:var(--border2);}
+
+
+/* ── SCROLL PROGRESS BAR ── */
+.scroll-progress{
+  position:fixed;top:0;left:0;z-index:9999;
+  height:3px;width:0%;
+  background:linear-gradient(90deg,var(--g3),var(--g1),#8AE8B0);
+  border-radius:0 2px 2px 0;
+  transition:width 0.1s linear;
+  box-shadow:0 0 8px rgba(74,200,120,0.5);
+}
+
+/* ── SMOOTH CARD ANIMATION ── */
+.stop-body,.day-body{
+  display:none;
+  overflow:hidden;
+  max-height:0;
+  transition:max-height 0.45s cubic-bezier(0.34,1.2,0.64,1),opacity 0.3s ease;
+  opacity:0;
+}
+.stop-card.open .stop-body,
+.day-card.open .day-body{
+  display:block;
+  max-height:3000px;
+  opacity:1;
+  animation:none;
+}
+
+/* ── MICRO INTERACTIONS ── */
+.stop-btn,.hero-tab{
+  position:relative;overflow:hidden;
+  transition:transform 0.12s ease, box-shadow 0.15s ease !important;
+}
+.stop-btn:active,.hero-tab:active{
+  transform:scale(0.96) !important;
+}
+.stop-btn.active,.hero-tab.active{
+  box-shadow:0 0 16px rgba(74,200,120,0.25);
+}
+/* Ripple */
+.ripple{
+  position:absolute;border-radius:50%;
+  background:rgba(74,200,120,0.25);
+  transform:scale(0);
+  animation:rippleAnim 0.5s linear;
+  pointer-events:none;
+}
+@keyframes rippleAnim{
+  to{transform:scale(4);opacity:0;}
+}
+/* Nav btn press */
+.nav-btn{transition:color 0.15s,transform 0.1s !important;}
+.nav-btn:active{transform:scale(0.94);}
+
+/* ── DARK/LIGHT TOGGLE ── */
+.theme-toggle{
+  margin-left:auto;flex-shrink:0;
+  width:36px;height:36px;border-radius:50%;
+  border:1px solid var(--border2);
+  background:var(--bg3);
+  cursor:pointer;
+  display:flex;align-items:center;justify-content:center;
+  font-size:16px;
+  transition:all 0.2s;
+  color:var(--text);
+}
+.theme-toggle:hover{background:var(--surface);border-color:var(--g1);}
+
+/* ── LIGHT MODE ── */
+body.light-mode{
+  --bg:#F4F1EC;
+  --bg2:#EDEAE3;
+  --bg3:#E4E0D7;
+  --surface:#F9F7F3;
+  --surface2:#EAE6DE;
+  --border:rgba(30,25,20,0.1);
+  --border2:rgba(30,25,20,0.18);
+  --text:#1A1714;
+  --muted:#6A6560;
+  --faint:#B0ABA3;
+}
+body.light-mode .hero{background:var(--bg2) !important;}
+body.light-mode h1 .white{color:var(--text) !important;}
+body.light-mode .sticky-nav{background:rgba(244,241,236,0.95) !important;}
+body.light-mode .nav-logo{color:var(--g1) !important;}
+body.light-mode .route-bar{background:var(--bg3) !important;}
+body.light-mode .rs-city{color:var(--text) !important;}
+body.light-mode .hero-bg{opacity:0.4;}
+
+/* ── ELEVATION PROFILES ── */
+.elev-profile{
+  margin:12px 0 8px;
+  background:var(--bg3);
+  border-radius:10px;
+  padding:12px 14px 8px;
+  border:1px solid var(--border);
+}
+.elev-label{font-size:9px;font-weight:600;letter-spacing:0.1em;text-transform:uppercase;color:var(--muted);margin-bottom:8px;}
+.elev-svg{width:100%;height:80px;overflow:visible;}
+.elev-fill{fill:rgba(74,200,120,0.12);}
+.elev-line{fill:none;stroke:var(--g1);stroke-width:2;stroke-linecap:round;stroke-linejoin:round;}
+.elev-dot{fill:var(--g1);}
+.elev-dot-start{fill:var(--teal);}
+.elev-dot-end{fill:var(--gold);}
+.elev-label-pt{font-size:9px;fill:var(--muted);font-family:'Syne',sans-serif;}
+.elev-label-pt.top{fill:var(--g1);font-weight:700;}
+.elev-stats{display:flex;gap:16px;margin-top:6px;}
+.elev-stat{font-size:10px;color:var(--muted);}
+.elev-stat strong{color:var(--text);font-weight:600;}
+
+</style>
+</head>
+<body class="">
+<div class="scroll-progress" id="scrollBar" style="width: 30.8107%;"></div>
+
+<header class="hero">
+  <div class="hero-bg"></div><div class="hero-grid"></div><div class="hero-dots"></div>
+  <div class="hero-inner">
+    <div class="eyebrow"><span class="eyebrow-line"></span>Reiseplan 2026</div>
+    <h1><span class="accent">Rügen</span><br><span class="white">Reise</span></h1>
+    <div class="hero-meta">
+      <div class="meta-item"><span class="meta-dot"></span>10. – 15. Mai 2026</div>
+      <div class="meta-item"><span class="meta-dot"></span>5 Nächte · Sellin</div>
+      <div class="meta-item"><span class="meta-dot"></span>Natur · Wandern · Romantik</div>
+      <div class="meta-item"><span class="meta-dot"></span>Bergedorf → Rügen</div>
+    </div>
+    <div class="hero-stats-row">
+      <div class="hstat-pill"><span class="hstat-val"><span class="count-anim" data-target="5">5</span></span><span class="hstat-lbl">Nächte</span></div>
+      <div class="hstat-pill"><span class="hstat-val"><span class="count-anim" data-target="310" data-suffix=" km">310 km</span></span><span class="hstat-lbl">Anfahrt</span></div>
+      <div class="hstat-pill"><span class="hstat-val"><span class="count-anim" data-target="615" data-suffix=" €">615 €</span></span><span class="hstat-lbl">Budget gesamt</span></div>
+      <div class="hstat-pill"><span class="hstat-val">10°</span><span class="hstat-lbl">bis 17°C</span></div>
+    </div>
+    <div class="route-timeline">
+      <div class="rt-stop"><div class="rt-dot active"></div><div class="rt-label">Bergedorf</div><div class="rt-date">10. Mai 08:00</div></div>
+      <div class="rt-line"></div>
+      <div class="rt-stop"><div class="rt-dot active"></div><div class="rt-label">Stralsund</div><div class="rt-date">Tanken!</div></div>
+      <div class="rt-line"></div>
+      <div class="rt-stop"><div class="rt-dot active"></div><div class="rt-label">Sellin</div><div class="rt-date">5 Nächte</div></div>
+      <div class="rt-line"></div>
+      <div class="rt-stop"><div class="rt-dot" style="border-color:var(--muted)"></div><div class="rt-label">Bergedorf</div><div class="rt-date">15. Mai ~15:00</div></div>
+    </div>
+    <div class="stops-row">
+      <a class="stop-btn hero-tab active" href="file:///C:/Users/LuisJoseMarcanoMenen/Downloads/ruegen_reiseplan_2026_2.html#" onclick="showPage(&#39;reiseplan&#39;);return false;">
+        <span class="ht-info"><span class="ht-label">Tag für Tag</span><span class="ht-name">Reiseplan</span></span>
+      </a>
+      <a class="stop-btn hero-tab" href="file:///C:/Users/LuisJoseMarcanoMenen/Downloads/ruegen_reiseplan_2026_2.html#" onclick="showPage(&#39;wandern&#39;);return false;">
+        <span class="ht-info"><span class="ht-label">Hochuferweg · Jasmund · Arkona</span><span class="ht-name">Wandertouren</span></span>
+      </a>
+      <a class="stop-btn hero-tab" href="file:///C:/Users/LuisJoseMarcanoMenen/Downloads/ruegen_reiseplan_2026_2.html#" onclick="showPage(&#39;praktisch&#39;);return false;">
+        <span class="ht-info"><span class="ht-label">Tipps · Packliste · Budget</span><span class="ht-name">Praktisches</span></span>
+      </a>
+    </div>
+  </div>
+</header>
+
+<nav class="sticky-nav">
+  <div class="nav-inner">
+    <div class="nav-logo">RG'26</div>
+    <button class="nav-btn active" onclick="showPage(&#39;reiseplan&#39;)">Reiseplan</button>
+    <button class="nav-btn" onclick="showPage(&#39;wandern&#39;)">Wandertouren</button>
+    <button class="nav-btn" onclick="showPage(&#39;praktisch&#39;)">Praktisches</button>
+    <button class="theme-toggle" id="themeToggle" onclick="toggleTheme()" title="Dark/Light Mode">☾</button>
+  </div>
+</nav>
+
+<main>
+
+<!-- ══ PAGE: REISEPLAN ══ -->
+<div class="page active" id="page-reiseplan">
+<div class="sections">
+
+  <div class="page-hdr section-anim visible">
+    <div class="page-hdr-label">10. – 15. Mai 2026 · 5 Nächte</div>
+    <div class="page-hdr-title">Der <span class="acc">Reiseplan</span></div>
+    <div class="page-hdr-sub">Bergedorf → Stralsund → Sellin · 310 km · A20</div>
+  </div>
+
+  <div class="route-bar section-anim visible">
+    <div class="route-title">Auf einen Blick</div>
+    <div class="route-steps">
+      <div class="rs"><div class="rs-flag">HH</div><div class="rs-city">Bergedorf</div><div class="rs-date">So 08:00</div></div>
+      <div class="rs-arr">→<div class="rs-dist">~2,5 h</div></div>
+      <div class="rs"><div class="rs-flag">HST</div><div class="rs-city">Stralsund</div><div class="rs-date">Tanken!</div></div>
+      <div class="rs-arr">→<div class="rs-dist">~45 min</div></div>
+      <div class="rs"><div class="rs-flag">RÜG</div><div class="rs-city">Sellin</div><div class="rs-date">10.–15. Mai</div></div>
+      <div class="rs-arr">→<div class="rs-dist">~3 h 15</div></div>
+      <div class="rs"><div class="rs-flag">HH</div><div class="rs-city">Bergedorf</div><div class="rs-date">Fr ~15:00</div></div>
+    </div>
+  </div>
+  <div class="car-note section-anim visible"><strong>Anfahrt So, 10.05:</strong> Abfahrt 08:00 Uhr aus Bergedorf · A1 → A20 · ca. 3 h 15 min (310 km) · Ankunft ~11:15 Uhr. <strong>Letzter Tankstopp in Stralsund</strong> — Sprit auf der Insel bis zu 15 Cent teurer! · Check-in Sellin erst um 16:00 Uhr → perfekter Puffer für Mittagessen und ersten Spaziergang.</div>
+
+  <div style="margin-top:28px;"></div>
+
+  <!-- TAG 1 -->
+  <div class="stop-card section-anim visible open" id="t1">
+    <div class="stop-head" onclick="toggleCard(&#39;t1&#39;)">
+      <div class="stop-accent" style="background:var(--teal)"></div>
+      <div class="stop-badge" style="color:var(--teal)"><div class="stop-num">So</div><div class="stop-flag">10. Mai</div></div>
+      <div class="stop-main">
+        <div class="stop-name" style="color:var(--teal)">Anreise &amp; erster Abend</div>
+        <div class="stop-sub">Bergedorf → Sellin · Ankommen · Seebrücke · Romantischer Abend</div>
+        <div class="stop-meta">
+          <span class="date-pill" style="background:var(--bg3);color:var(--teal)">Anreisetag</span>
+          <span class="weather-pill">☀ <span class="weather-temp">12–16°C</span>&nbsp;· Meist sonnig</span>
+        </div>
+      </div>
+      <div class="stop-right"><div class="click-hint">Details ↓</div><div class="chevron"></div></div>
+    </div>
+    <div class="stop-body" style="display: block; max-height: 3000px; opacity: 1; transition: max-height 0.45s cubic-bezier(0.34, 1.2, 0.64, 1), opacity 0.3s;">
+      <div class="sub-title">Tagesplan</div>
+      <div class="sched">
+        <div class="sched-row"><div class="sched-time">08:00</div><div class="sched-content"><div class="sched-ttl">Abfahrt Bergedorf</div><div class="sched-det">A1 → A20 · ca. 3 h 15 min · 310 km</div></div></div>
+        <div class="sched-row"><div class="sched-time">10:30</div><div class="sched-content"><div class="sched-ttl">Kurze Pause Rastanlage Tribsees</div><div class="sched-det">Kaffee &amp; Beine vertreten · letzte Autobahnraststätte vor der Insel</div></div></div>
+        <div class="sched-row"><div class="sched-time">11:00</div><div class="sched-content"><div class="sched-ttl">Tanken in Stralsund</div><div class="sched-det">Letzter günstiger Stopp vor der Brücke — Sprit auf Rügen teurer!</div></div></div>
+        <div class="sched-row"><div class="sched-time">11:45</div><div class="sched-content"><div class="sched-ttl">Ankunft Sellin · Gepäck im Auto lassen</div><div class="sched-det">Check-in erst um 16:00 — wir haben ~4 Stunden für einen ersten Spaziergang</div></div></div>
+        <div class="sched-row"><div class="sched-time">12:00</div><div class="sched-content"><div class="sched-ttl">Mittagessen in Sellin</div><div class="sched-det">Fischbrötchen an der Promenade oder Restaurant am Kurplatz</div></div></div>
+        <div class="sched-row"><div class="sched-time">13:30</div><div class="sched-content"><div class="sched-ttl">Seebrücke Sellin erkunden</div><div class="sched-det">Eine der schönsten Seebrücken Deutschlands · erster Blick aufs Meer · 200 m lang · kostenlos</div></div></div>
+        <div class="sched-row"><div class="sched-time">15:00</div><div class="sched-content"><div class="sched-ttl">Strand · Promenade · entspannen</div><div class="sched-det">Gemütlicher Spaziergang bis Check-in · Eis holen · Meeresluft genießen</div></div></div>
+        <div class="sched-row"><div class="sched-time">16:00</div><div class="sched-content"><div class="sched-ttl">Check-in Unterkunft Sellin</div></div></div>
+        <div class="sched-row"><div class="sched-time">19:30</div><div class="sched-content"><div class="sched-ttl">Romantisches Abendessen in Sellin</div><div class="sched-det">Restaurant an der Promenade · erster Abend auf der Insel genießen</div></div></div>
+        <div class="sched-row"><div class="sched-time">21:30</div><div class="sched-content"><div class="sched-ttl">Abendspaziergang Seebrücke bei Nacht</div><div class="sched-det">Die Seebrücke ist abends beleuchtet — absolut romantisch!</div></div></div>
+      </div>
+      <div class="note-box"><strong>Romantik-Tipp:</strong> Die Seebrücke Sellin ist abends beleuchtet und zu dieser Jahreszeit fast menschenleer. Perfekter erster Abend!</div>
+    </div>
+  </div>
+
+  <!-- TAG 2 -->
+  <div class="stop-card section-anim visible open" id="t2">
+    <div class="stop-head" onclick="toggleCard(&#39;t2&#39;)">
+      <div class="stop-accent" style="background:var(--g1)"></div>
+      <div class="stop-badge" style="color:var(--g1)"><div class="stop-num">Mo</div><div class="stop-flag">11. Mai</div></div>
+      <div class="stop-main">
+        <div class="stop-name" style="color:var(--g1)">Hochuferweg: Sellin → Binz</div>
+        <div class="stop-sub">Bester Wandertag · 14 km · Buchenwälder · Steilküste · 4,8 Sterne AllTrails</div>
+        <div class="stop-meta">
+          <span class="date-pill" style="background:var(--bg3);color:var(--g1)">Wandertag 1</span>
+          <span class="weather-pill">☀ <span class="weather-temp">13–17°C</span>&nbsp;· Bester Wandertag der Woche</span>
+        </div>
+      </div>
+      <div class="stop-right"><div class="click-hint">Details ↓</div><div class="chevron"></div></div>
+    </div>
+    <div class="stop-body" style="display: block; max-height: 3000px; opacity: 1; transition: max-height 0.45s cubic-bezier(0.34, 1.2, 0.64, 1), opacity 0.3s;">
+      <div class="note-box"><strong>Warum Montag für diese Tour?</strong> Montag hat laut Wetterstatistik die höchste Sonnenscheinwahrscheinlichkeit Anfang Mai auf Rügen. Außerdem: weniger Tagesgäste als am Wochenende — der Weg gehört uns fast allein!</div>
+      <div class="sub-title">Tagesplan</div>
+      <div class="sched">
+        <div class="sched-row"><div class="sched-time">08:30</div><div class="sched-content"><div class="sched-ttl">Frühstück &amp; Start Hochuferweg</div><div class="sched-det">Start direkt ab Sellin → Binz · ca. 7 km Hinweg durch Buchenwald über der Steilküste</div></div></div>
+        <div class="sched-row"><div class="sched-time">12:00</div><div class="sched-content"><div class="sched-ttl">Mittagspause in Binz</div><div class="sched-det">Strandpromenade Binz · Restaurant oder Café · ggf. kurzes Bad (~12°C Ostsee für Mutige!)</div></div></div>
+        <div class="sched-row"><div class="sched-time">13:30</div><div class="sched-content"><div class="sched-ttl">Rückweg oder Bäderbus Linie 19</div><div class="sched-det">Bus Binz → Sellin (15 min, ~2 €) · oder zu Fuß zurück (nochmal 7 km)</div></div></div>
+        <div class="sched-row"><div class="sched-time">15:30</div><div class="sched-content"><div class="sched-ttl">Zurück in Sellin · erholen</div></div></div>
+        <div class="sched-row"><div class="sched-time">18:00</div><div class="sched-content"><div class="sched-ttl">Romantisches Abendessen</div><div class="sched-det">Wir haben uns den Abend verdient — Lieblingsrestaurant oder Unterkunft genießen</div></div></div>
+      </div>
+      <div class="sub-title">Highlights &amp; Tipps</div>
+      <div class="cards-grid">
+        <div class="card"><div class="card-title">Der Weg selbst ist das Ziel</div><div class="card-desc">Alter Buchenwald direkt über der Steilküste — Blick aufs Meer zwischen den Bäumen. Im Mai frisches Grün + Vogelgesang. Einer der schönsten Küstenwanderwege Deutschlands.</div><span class="card-tag" style="background:var(--g1-dim);color:var(--g1)">4,8 ★ AllTrails</span></div>
+        <div class="card"><div class="card-title">Ausrüstung wichtig!</div><div class="card-desc">Feste Wanderschuhe mit Knöchelstütze — viele Wurzeln und nasse Passagen. Snacks + 1,5 L Wasser mitnehmen — keine Versorgung auf dem Weg!</div><span class="card-tag" style="background:var(--coral-dim);color:var(--coral)">Pflicht</span></div>
+        <div class="card"><div class="card-title">Bäderbus Linie 19</div><div class="card-desc">Sellin – Binz – Sassnitz. Perfekt wenn wir nur eine Richtung laufen wollen. Fährt stündlich, kostet ~2 € p.P. Kein Auto nötig!</div><span class="card-tag" style="background:var(--teal-dim);color:var(--teal)">Praktisch</span></div>
+        <div class="card"><div class="card-title">Romantik-Moment</div><div class="card-desc">An der Steilküste gibt es vereinzelte Aussichtspunkte direkt über dem Meer — perfekt für ein Foto zu zweit mit Ostsee im Hintergrund!</div><span class="card-tag" style="background:var(--gold-dim);color:var(--gold)">Romantisch</span></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- TAG 3 -->
+  <div class="stop-card section-anim visible open" id="t3">
+    <div class="stop-head" onclick="toggleCard(&#39;t3&#39;)">
+      <div class="stop-accent" style="background:var(--coral)"></div>
+      <div class="stop-badge" style="color:var(--coral)"><div class="stop-num">Di</div><div class="stop-flag">12. Mai</div></div>
+      <div class="stop-main">
+        <div class="stop-name" style="color:var(--coral)">Nationalpark Jasmund &amp; Kreidefelsen</div>
+        <div class="stop-sub">Königsstuhl · Skywalk · Piratenschlucht · 8 km · 4,7 Sterne</div>
+        <div class="stop-meta">
+          <span class="date-pill" style="background:var(--bg3);color:var(--coral)">Wandertag 2</span>
+          <span class="weather-pill">☁ <span class="weather-temp">11–15°C</span>&nbsp;· Wechselhaft · Regenjacke mit!</span>
+        </div>
+      </div>
+      <div class="stop-right"><div class="click-hint">Details ↓</div><div class="chevron"></div></div>
+    </div>
+    <div class="stop-body" style="display: block; max-height: 3000px; opacity: 1; transition: max-height 0.45s cubic-bezier(0.34, 1.2, 0.64, 1), opacity 0.3s;">
+      <div class="warn-box"><strong>Früh starten!</strong> Parkplatz am Nationalparkzentrum Königsstuhl ist bis 10 Uhr meist noch frei — danach schnell voll. Shuttle ab Sassnitz nutzen als Alternative.</div>
+      <div class="sub-title">Tagesplan</div>
+      <div class="sched">
+        <div class="sched-row"><div class="sched-time">08:00</div><div class="sched-content"><div class="sched-ttl">Früh Abfahrt nach Sassnitz (~30 min)</div><div class="sched-det">Früh starten — Parkplatz begrenzt! Alternativ: Shuttle ab Sassnitz Bahnhof</div></div></div>
+        <div class="sched-row"><div class="sched-time">09:00</div><div class="sched-content"><div class="sched-ttl">Kreidefelsen-Wanderung starten</div><div class="sched-det">Piratenschlucht → Küstenpfad → Wissower Klinken → Königsstuhl · ca. 8 km · 4,7 ★</div></div></div>
+        <div class="sched-row"><div class="sched-time">12:30</div><div class="sched-content"><div class="sched-ttl">Nationalparkzentrum Königsstuhl</div><div class="sched-det">Skywalk über den Kreidefelsen: ~11 € p.P. · <strong>Unbedingt online vorbuchen!</strong> · Mittagessen im Restaurant</div></div></div>
+        <div class="sched-row"><div class="sched-time">15:00</div><div class="sched-content"><div class="sched-ttl">Rückfahrt nach Sellin</div><div class="sched-det">Ruhiger Nachmittag · Café oder Spa in der Unterkunft</div></div></div>
+        <div class="sched-row"><div class="sched-time">19:00</div><div class="sched-content"><div class="sched-ttl">Abendessen &amp; romantischer Abend</div></div></div>
+      </div>
+      <div class="sub-title">Wichtige Infos</div>
+      <div class="cards-grid">
+        <div class="card"><div class="card-title">Skywalk vorbuchen!</div><div class="card-desc">Tickets online reservieren: nationalparkzentrum-koenigsstuhl.de · ca. 11 € p.P. · Im Mai noch relativ wenig Andrang — aber trotzdem vorbuchen!</div><span class="card-tag" style="background:var(--coral-dim);color:var(--coral)">Online buchen!</span></div>
+        <div class="card"><div class="card-title">Die Kreide leuchtet</div><div class="card-desc">An bewölkten Tagen leuchten die weißen Kreidefelsen besonders intensiv — dieser Tag ist also auch bei wechselhaftem Wetter wunderschön!</div><span class="card-tag" style="background:var(--g1-dim);color:var(--g1)">Bei jedem Wetter</span></div>
+        <div class="card"><div class="card-title">Piratenschlucht</div><div class="card-desc">Mystische Schlucht durch den Buchenwald — im Mai frisches Frühlingsgrün. Sehr romantisch und kaum Touristen auf diesem Teilstück.</div><span class="card-tag" style="background:var(--gold-dim);color:var(--gold)">Romantisch</span></div>
+        <div class="card"><div class="card-title">Shuttle-Option</div><div class="card-desc">Bus ab Sassnitz Bahnhof direkt zum Nationalparkzentrum. So sparen wir uns den Parkplatz-Stress vollständig.</div><span class="card-tag" style="background:var(--teal-dim);color:var(--teal)">Stressfrei</span></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- TAG 4 -->
+  <div class="stop-card section-anim visible open" id="t4">
+    <div class="stop-head" onclick="toggleCard(&#39;t4&#39;)">
+      <div class="stop-accent" style="background:var(--gold)"></div>
+      <div class="stop-badge" style="color:var(--gold)"><div class="stop-num">Mi</div><div class="stop-flag">13. Mai</div></div>
+      <div class="stop-main">
+        <div class="stop-name" style="color:var(--gold)">Kap Arkona &amp; Fischerdorf Vitt</div>
+        <div class="stop-sub">Nordspitze Rügens · Leuchttürme · romantisches Fischerdorf · 4,5 Sterne</div>
+        <div class="stop-meta">
+          <span class="date-pill" style="background:var(--bg3);color:var(--gold)">Ausflugstag</span>
+          <span class="weather-pill">☀ <span class="weather-temp">13–18°C</span>&nbsp;· Sonnig · Windiger</span>
+        </div>
+      </div>
+      <div class="stop-right"><div class="click-hint">Details ↓</div><div class="chevron"></div></div>
+    </div>
+    <div class="stop-body" style="display: block; max-height: 3000px; opacity: 1; transition: max-height 0.45s cubic-bezier(0.34, 1.2, 0.64, 1), opacity 0.3s;">
+      <div class="sub-title">Tagesplan</div>
+      <div class="sched">
+        <div class="sched-row"><div class="sched-time">09:00</div><div class="sched-content"><div class="sched-ttl">Abfahrt nach Putgarten (~1 h)</div></div></div>
+        <div class="sched-row"><div class="sched-time">10:00</div><div class="sched-content"><div class="sched-ttl">Kap Arkona erkunden</div><div class="sched-det">Nordlichste Spitze Rügens · 2 Leuchttürme · Jaromarsburg · Strandwanderung an der Steilküste</div></div></div>
+        <div class="sched-row"><div class="sched-time">12:30</div><div class="sched-content"><div class="sched-ttl">Mittagessen in Vitt</div><div class="sched-det">Winziges Fischerdorf direkt am Bodden · romantischer geht es kaum · Fischsuppe direkt am Hafen</div></div></div>
+        <div class="sched-row"><div class="sched-time">14:30</div><div class="sched-content"><div class="sched-ttl">Abends: Bodden-Spaziergang Sellin</div><div class="sched-det">Rückfahrt · Spaziergang am Boddengewässer Moritzburg-Seedorf-Weg</div></div></div>
+        <div class="sched-row"><div class="sched-time">19:30</div><div class="sched-content"><div class="sched-ttl">Romantisches Abendessen · vorletzter Abend</div></div></div>
+      </div>
+      <div class="cards-grid">
+        <div class="card"><div class="card-title">Vitt — nicht verpassen!</div><div class="card-desc">Eines der romantischsten und kleinsten Fischerdörfer Deutschlands. Nur ~30 Häuser, ein Hafen, ein Lokal. Im Mai kaum Touristen — fast für uns allein!</div><span class="card-tag" style="background:var(--gold-dim);color:var(--gold)">Romantik pur</span></div>
+        <div class="card"><div class="card-title">Kap Arkona Sonnenuntergang</div><div class="card-desc">Falls wir abends nochmal rausfahren wollen: Kap Arkona bei Sonnenuntergang ist unvergesslich — die Steilküste leuchtet orange-rot.</div><span class="card-tag" style="background:var(--coral-dim);color:var(--coral)">Optional abends</span></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- TAG 5 -->
+  <div class="stop-card section-anim visible open" id="t5">
+    <div class="stop-head" onclick="toggleCard(&#39;t5&#39;)">
+      <div class="stop-accent" style="background:var(--moss)"></div>
+      <div class="stop-badge" style="color:var(--moss)"><div class="stop-num">Do</div><div class="stop-flag">14. Mai</div></div>
+      <div class="stop-main">
+        <div class="stop-name" style="color:var(--moss)">Prora &amp; entspannter letzter Tag</div>
+        <div class="stop-sub">Historischer Strand · freier Tag · Binz · letzter romantischer Abend</div>
+        <div class="stop-meta">
+          <span class="date-pill" style="background:var(--bg3);color:var(--moss)">Letzter ganzer Tag</span>
+          <span class="weather-pill">☀ <span class="weather-temp">14–19°C</span>&nbsp;· Wärmster Tag der Woche</span>
+        </div>
+      </div>
+      <div class="stop-right"><div class="click-hint">Details ↓</div><div class="chevron"></div></div>
+    </div>
+    <div class="stop-body" style="display: block; max-height: 3000px; opacity: 1; transition: max-height 0.45s cubic-bezier(0.34, 1.2, 0.64, 1), opacity 0.3s;">
+      <div class="sub-title">Tagesplan</div>
+      <div class="sched">
+        <div class="sched-row"><div class="sched-time">09:30</div><div class="sched-content"><div class="sched-ttl">Ausschlafen &amp; gemütliches Frühstück</div><div class="sched-det">Letzter ganzer Tag — kein Stress, wir genießen!</div></div></div>
+        <div class="sched-row"><div class="sched-time">11:00</div><div class="sched-content"><div class="sched-ttl">Prora Strand</div><div class="sched-det">4,5 km unberührter Sandstrand · historische KdF-Anlage · Strandspaziergang zu zweit</div></div></div>
+        <div class="sched-row"><div class="sched-time">13:00</div><div class="sched-content"><div class="sched-ttl">Freie Zeit in Binz</div><div class="sched-det">Souvenirs · Eiskaffee · Strandkorb mieten · die Bäderarchitektur genießen</div></div></div>
+        <div class="sched-row"><div class="sched-time">16:00</div><div class="sched-content"><div class="sched-ttl">Abschlussspaziergang Seebrücke Sellin</div><div class="sched-det">Nochmal die Seebrücke — diesmal als bewusstes "auf Wiedersehen" an die Insel</div></div></div>
+        <div class="sched-row"><div class="sched-time">19:00</div><div class="sched-content"><div class="sched-ttl">Romantisches Abschlussabendessen</div><div class="sched-det">Lieblingsrestaurant der Reise nochmal besuchen · letzten Abend genießen</div></div></div>
+      </div>
+      <div class="note-box"><strong>Donnerstag ist Glück:</strong> Laut Wetterstatistik ist Mittwoch–Donnerstag Anfang Mai auf Rügen oft der wärmste Teil der Woche — perfekt für den letzten Strandtag!</div>
+      <div class="car-note"><strong>Rückfahrt Fr, 15.05:</strong> Check-out 11:00 Uhr · Abfahrt ~11:30 Uhr · Sellin → Bergedorf ca. 3 h 15 min · Ankunft ~14:45 Uhr</div>
+    </div>
+  </div>
+
+</div>
+</div>
+
+<!-- ══ PAGE: WANDERN ══ -->
+<div class="page" id="page-wandern">
+<div class="sections">
+
+  <div class="page-hdr section-anim visible">
+    <div class="page-hdr-label">3 Wandertouren · Rügen Mai 2026</div>
+    <div class="page-hdr-title">Wander<span class="acc">touren</span></div>
+    <div class="page-hdr-sub">Die 3 besten Touren der Insel · mit Wetter-Empfehlung</div>
+    <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:16px;">
+      <div style="display:flex;align-items:center;gap:7px;font-size:12px;color:var(--muted);">
+        <span style="background:var(--g1-dim);color:var(--g1);font-size:10px;font-weight:700;padding:2px 9px;border-radius:5px;">Leicht</span> unter 10 km
+      </div>
+      <div style="display:flex;align-items:center;gap:7px;font-size:12px;color:var(--muted);">
+        <span style="background:var(--gold-dim);color:var(--gold);font-size:10px;font-weight:700;padding:2px 9px;border-radius:5px;">Mittel</span> 10–20 km
+      </div>
+      <div style="display:flex;align-items:center;gap:7px;font-size:12px;color:var(--muted);">
+        <span style="background:var(--coral-dim);color:var(--coral);font-size:10px;font-weight:700;padding:2px 9px;border-radius:5px;">Anspruchsvoll</span> 20+ km
+      </div>
+    </div>
+  </div>
+
+  <!-- TOUR 1 -->
+  <div class="region-hdr section-anim visible">
+    <div class="region-num">01</div>
+    <div>
+      <div class="region-lbl">Mo · 11. Mai · Bester Wandertag</div>
+      <div class="region-name" style="color:var(--g1)">Hochuferweg Sellin → Binz</div>
+      <div class="region-dates">14 km hin &amp; zurück · Buchenwald · Steilküste · 4,8 ★</div>
+    </div>
+  </div>
+  <div class="day-card section-anim visible" id="wd1">
+    <div class="day-head" onclick="toggleDay(&#39;wd1&#39;)">
+      <div class="day-date-col"><div class="day-dow">Mo</div><div class="day-num">11</div><div class="day-mon">Mai</div></div>
+      <div class="day-main-col"><div class="day-title">Hochuferweg Sellin → Binz</div><div class="day-sub">Buchenwald über Steilküste · 14 km · ~4 h · Start ab Unterkunft</div></div>
+      <div class="day-right-col"><span class="diff-pill mid">Mittel</span><div class="chevron"></div></div>
+    </div>
+    <div class="day-body">
+      <div class="stats-bar">
+        <div class="sbar-item"><div class="sbar-val">14</div><div class="sbar-lbl">km</div></div>
+        <div class="sbar-item"><div class="sbar-val">~4</div><div class="sbar-lbl">Stunden</div></div>
+        <div class="sbar-item"><div class="sbar-val" style="font-size:13px;padding-top:2px;"><span class="stars"><svg class="star" viewBox="0 0 16 16"><path d="M8 1l1.8 3.6L14 5.4l-3 2.9.7 4.1L8 10.3l-3.7 2.1.7-4.1-3-2.9 4.2-.8z" fill="#C8A84A"></path></svg><svg class="star" viewBox="0 0 16 16"><path d="M8 1l1.8 3.6L14 5.4l-3 2.9.7 4.1L8 10.3l-3.7 2.1.7-4.1-3-2.9 4.2-.8z" fill="#C8A84A"></path></svg><svg class="star" viewBox="0 0 16 16"><path d="M8 1l1.8 3.6L14 5.4l-3 2.9.7 4.1L8 10.3l-3.7 2.1.7-4.1-3-2.9 4.2-.8z" fill="#C8A84A"></path></svg><svg class="star" viewBox="0 0 16 16"><path d="M8 1l1.8 3.6L14 5.4l-3 2.9.7 4.1L8 10.3l-3.7 2.1.7-4.1-3-2.9 4.2-.8z" fill="#C8A84A"></path></svg><svg class="star" viewBox="0 0 16 16"><defs><lineargradient id="sg48"><stop offset="80%" stop-color="#C8A84A"></stop><stop offset="80%" stop-color="#2E4A34"></stop></lineargradient></defs><path d="M8 1l1.8 3.6L14 5.4l-3 2.9.7 4.1L8 10.3l-3.7 2.1.7-4.1-3-2.9 4.2-.8z" fill="url(#sg48)"></path></svg></span></div><div class="sbar-lbl">AllTrails</div></div>
+        <div class="sbar-item"><div class="sbar-val">0 €</div><div class="sbar-lbl">Eintritt</div></div>
+      </div>
+      <p class="hike-desc">Einer der schönsten Küstenwanderwege Deutschlands. Alter Buchenwald direkt über der Steilküste — zwischen den Bäumen immer wieder Blicke auf die Ostsee. Im Mai frisches Frühlingsgrün und Vogelgesang. Start direkt ab Sellin, Ziel in Binz mit eleganter Bäderarchitektur. Komplett ohne Auto möglich — Rückweg per Bäderbus Linie 19.</p>
+      <div class="tips-2col">
+        <div class="tip-sm"><div class="tip-sm-lbl">Ausrüstung</div><div class="tip-sm-txt">Wanderschuhe mit Knöchelstütze Pflicht — viele Wurzeln und nasse Passagen. Snacks + 1,5 L Wasser mitnehmen.</div></div>
+        <div class="tip-sm"><div class="tip-sm-lbl">Romantik-Tipp</div><div class="tip-sm-txt">An der Steilküste gibt es versteckte Aussichtspunkte direkt über dem Meer — perfekt für ein Foto zu zweit!</div></div>
+      </div>
+      <div class="sched">
+        <div class="sched-row"><div class="sched-time">08:30</div><div class="sched-content"><div class="sched-ttl">Start Hochuferweg ab Sellin</div><div class="sched-det">Direkt ab Unterkunft — kein Auto nötig!</div></div></div>
+        <div class="sched-row"><div class="sched-time">12:00</div><div class="sched-content"><div class="sched-ttl">Mittagspause in Binz</div><div class="sched-det">Strandpromenade · Restaurant oder Café · ggf. Bad (~12°C)</div></div></div>
+        <div class="sched-row"><div class="sched-time">13:30</div><div class="sched-content"><div class="sched-ttl">Bäderbus Linie 19 zurück nach Sellin</div><div class="sched-det">~15 min · ~2 € p.P. · oder zu Fuß zurück</div></div></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- TOUR 2 -->
+  <div class="region-hdr section-anim visible" style="margin-top:40px;">
+    <div class="region-num">02</div>
+    <div>
+      <div class="region-lbl">Di · 12. Mai · Auch bei Wolken wunderschön</div>
+      <div class="region-name" style="color:var(--coral)">Nationalpark Jasmund — Königsstuhl</div>
+      <div class="region-dates">Kreidefelsen · 8 km · Piratenschlucht · Skywalk · 4,7 ★</div>
+    </div>
+  </div>
+  <div class="day-card section-anim visible" id="wd2">
+    <div class="day-head" onclick="toggleDay(&#39;wd2&#39;)">
+      <div class="day-date-col"><div class="day-dow">Di</div><div class="day-num">12</div><div class="day-mon">Mai</div></div>
+      <div class="day-main-col"><div class="day-title">Kreidefelsen-Wanderung + Skywalk</div><div class="day-sub">Piratenschlucht → Küstenpfad → Königsstuhl · 8 km · ~4 h</div></div>
+      <div class="day-right-col"><span class="diff-pill mid">Mittel</span><div class="chevron"></div></div>
+    </div>
+    <div class="day-body">
+      <div class="stats-bar">
+        <div class="sbar-item"><div class="sbar-val">8</div><div class="sbar-lbl">km</div></div>
+        <div class="sbar-item"><div class="sbar-val">~4</div><div class="sbar-lbl">Stunden</div></div>
+        <div class="sbar-item"><div class="sbar-val">~11€</div><div class="sbar-lbl">Skywalk p.P.</div></div>
+        <div class="sbar-item"><div class="sbar-val">4.7</div><div class="sbar-lbl">AllTrails ★</div></div>
+      </div>
+      <p class="hike-desc">Die Kreidefelsen des Nationalparks Jasmund sind eines der eindrucksvollsten Naturlandschaften Deutschlands. Die Route führt durch die geheimnisvolle Piratenschlucht, entlang des Küstenpfades direkt über dem Meer und zu den berühmten weißen Kreidefelsen. Krönung: der Skywalk über den Königsstuhl mit Blick auf die leuchtend weißen Felsen und die blaue Ostsee.</p>
+      <div class="elev-profile">
+        <div class="elev-label">Höhenprofil — Jasmund Küstenpfad</div>
+        <svg class="elev-svg" viewBox="0 0 400 80" preserveAspectRatio="none">
+          <defs><lineargradient id="elevRuegen1" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="rgba(74,200,120,0.3)"></stop><stop offset="100%" stop-color="rgba(74,200,120,0.02)"></stop></lineargradient></defs>
+          <polygon class="elev-fill" fill="url(#elevRuegen1)" points="0,70 60,55 120,25 200,20 280,18 320,30 380,60 400,68 400,80 0,80"></polygon>
+          <polyline class="elev-line" points="0,70 60,55 120,25 200,20 280,18 320,30 380,60 400,68"></polyline>
+          <circle class="elev-dot-start" cx="0" cy="70" r="4"></circle>
+          <circle class="elev-dot" cx="280" cy="18" r="5"></circle>
+          <circle class="elev-dot-end" cx="400" cy="68" r="3"></circle>
+          <text class="elev-label-pt" x="2" y="66">Start</text>
+          <text class="elev-label-pt top" x="258" y="14">~120m</text>
+          <text class="elev-label-pt" x="190" y="15">Königsstuhl</text>
+        </svg>
+        <div class="elev-stats">
+          <div class="elev-stat"><strong>+120m</strong> Aufstieg</div>
+          <div class="elev-stat"><strong>8 km</strong> gesamt</div>
+          <div class="elev-stat"><strong>~4 h</strong> Gehzeit</div>
+          <div class="elev-stat"><strong>Küstenwald</strong> · Kreide</div>
+        </div>
+      </div>
+      <div class="tips-2col">
+        <div class="tip-sm"><div class="tip-sm-lbl">Skywalk vorbuchen!</div><div class="tip-sm-txt">nationalparkzentrum-koenigsstuhl.de · ca. 11 € p.P. Im Mai noch wenig Andrang aber trotzdem vorbuchen!</div></div>
+        <div class="tip-sm"><div class="tip-sm-lbl">Kreide &amp; Wolken</div><div class="tip-sm-txt">Die Felsen leuchten auch bei bewölktem Himmel intensiv weiß — diese Tour ist bei jedem Wetter beeindruckend!</div></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- TOUR 3 -->
+  <div class="region-hdr section-anim visible" style="margin-top:40px;">
+    <div class="region-num">03</div>
+    <div>
+      <div class="region-lbl">Mi · 13. Mai · Leichte Tour mit Romantik</div>
+      <div class="region-name" style="color:var(--gold)">Kap Arkona &amp; Fischerdorf Vitt</div>
+      <div class="region-dates">Leichte Strandwanderung · Leuchttürme · Romantisches Mittagessen</div>
+    </div>
+  </div>
+  <div class="day-card section-anim visible" id="wd3">
+    <div class="day-head" onclick="toggleDay(&#39;wd3&#39;)">
+      <div class="day-date-col"><div class="day-dow">Mi</div><div class="day-num">13</div><div class="day-mon">Mai</div></div>
+      <div class="day-main-col"><div class="day-title">Kap Arkona + Fischerdorf Vitt</div><div class="day-sub">Leuchttürme · Strandwanderung · Romantisches Mittagessen in Vitt</div></div>
+      <div class="day-right-col"><span class="diff-pill easy">Leicht</span><div class="chevron"></div></div>
+    </div>
+    <div class="day-body">
+      <div class="stats-bar">
+        <div class="sbar-item"><div class="sbar-val">~6</div><div class="sbar-lbl">km</div></div>
+        <div class="sbar-item"><div class="sbar-val">~3</div><div class="sbar-lbl">Stunden</div></div>
+        <div class="sbar-item"><div class="sbar-val">0 €</div><div class="sbar-lbl">Eintritt</div></div>
+        <div class="sbar-item"><div class="sbar-val">4.5</div><div class="sbar-lbl">AllTrails ★</div></div>
+      </div>
+      <p class="hike-desc">Kap Arkona ist die nordlichste Spitze Rügens — und einer der romantischsten Orte der Insel. Zwei historische Leuchttürme, die Jaromarsburg und eine wunderschöne Strandwanderung entlang der Steilküste. Das Highlight: das winzige Fischerdorf Vitt mit nur 30 Häusern, einem kleinen Hafen und einem Lokal — kaum Touristen, fast wie aus der Zeit gefallen.</p>
+      <div class="tips-2col">
+        <div class="tip-sm"><div class="tip-sm-lbl">Vitt reservieren</div><div class="tip-sm-txt">Das einzige Lokal in Vitt hat begrenzte Plätze — im Voraus anrufen oder früh da sein. Fischsuppe direkt am Hafen = unvergesslich!</div></div>
+        <div class="tip-sm"><div class="tip-sm-lbl">Wind beachten</div><div class="tip-sm-txt">Kap Arkona ist die windreichste Stelle Rügens. Im Mai kann es sehr frisch sein — Jacke unbedingt mitnehmen!</div></div>
+      </div>
+    </div>
+  </div>
+
+</div>
+</div>
+
+<!-- ══ PAGE: PRAKTISCHES ══ -->
+<div class="page" id="page-praktisch">
+<div class="sections">
+
+  <div class="page-hdr section-anim visible">
+    <div class="page-hdr-label">Tipps · Budget · Packliste · Notfall</div>
+    <div class="page-hdr-title">Praktische <span class="acc">Infos</span></div>
+    <div class="page-hdr-sub">Alles was wir für Rügen wissen müssen</div>
+  </div>
+
+  <!-- BUDGET -->
+  <div class="budget-totals section-anim visible">
+    <div class="bt-card">
+      <div class="bt-label">Gesamt zu zweit</div>
+      <div class="bt-val">~ 615 €</div>
+      <div class="bt-sub">5 Nächte · Unterkunft + Mietwagen + Aktivitäten</div>
+    </div>
+    <div class="bt-card">
+      <div class="bt-label">Pro Person</div>
+      <div class="bt-val" style="color:var(--teal)">~ 308 €</div>
+      <div class="bt-sub">Exkl. Essen &amp; persönliche Ausgaben</div>
+    </div>
+  </div>
+
+  <div class="prog-section section-anim visible">
+    <div class="sub-title" style="margin-top:0;">Kostenverteilung</div>
+    <div class="prog-row"><span class="prog-label">Unterkunft (5 Nächte)</span><div class="prog-bg"><div class="prog-fill" style="width:57%;background:var(--g1)"></div></div><span class="prog-val">350 €</span></div>
+    <div class="prog-row"><span class="prog-label">Mietwagen (5 Tage)</span><div class="prog-bg"><div class="prog-fill" style="width:43%;background:var(--teal)"></div></div><span class="prog-val">265 €</span></div>
+    <div class="prog-row"><span class="prog-label">Benzin (~630 km)</span><div class="prog-bg"><div class="prog-fill" style="width:12%;background:var(--gold)"></div></div><span class="prog-val">~70 €</span></div>
+    <div class="prog-row"><span class="prog-label">Skywalk Königsstuhl (2x)</span><div class="prog-bg"><div class="prog-fill" style="width:4%;background:var(--coral)"></div></div><span class="prog-val">~22 €</span></div>
+    <div class="prog-row"><span class="prog-label">Essen &amp; Trinken (~40 €/Tag)</span><div class="prog-bg"><div class="prog-fill" style="width:33%;background:var(--moss)"></div></div><span class="prog-val">~200 €</span></div>
+  </div>
+
+  <div class="summary-table section-anim visible">
+    <div class="sum-row"><span class="sum-label">Unterkunft Sellin (5 Nächte, zu zweit)</span><span class="sum-val">350 €</span></div>
+    <div class="sum-row"><span class="sum-label">Mietwagen (inkl. Versicherung)</span><span class="sum-val">265 €</span></div>
+    <div class="sum-row"><span class="sum-label">Benzin (~630 km Gesamt)</span><span class="sum-val">~70 €</span></div>
+    <div class="sum-row"><span class="sum-label">Skywalk Königsstuhl (2 Personen)</span><span class="sum-val">~22 €</span></div>
+    <div class="sum-row"><span class="sum-label">Bäderbus &amp; Parkgebühren</span><span class="sum-val">~15 €</span></div>
+    <div class="sum-row"><span class="sum-label">Essen &amp; Trinken (5 Tage, zu zweit)</span><span class="sum-val">~200 €</span></div>
+    <div class="sum-total"><span class="sum-total-label">Gesamt zu zweit</span><span class="sum-total-val">~ 922 €</span></div>
+    <div class="sum-pp"><span class="sum-pp-label">Pro Person</span><span class="sum-pp-val">~ 461 €</span></div>
+  </div>
+
+  <div class="sub-title" style="margin-top:28px;">Wetter Mai auf Rügen</div>
+  <div class="info-grid section-anim">
+    <div class="info-card"><h4>Temperaturen</h4><p>Durchschnittlich <strong>10–17°C</strong> tagsüber. Morgens und abends kühler (~8°C). Ostseewind macht es frischer als die Temperatur zeigt — immer eine Schicht mehr einpacken!</p></div>
+    <div class="info-card"><h4>Sonnenstunden</h4><p>Mai ist einer der <strong>sonnigsten Monate</strong> auf Rügen mit bis zu 9–10 Stunden Helligkeit pro Tag. Sonnenaufgang ~5:30 Uhr, Untergang ~21:00 Uhr. Lange Tage!</p></div>
+    <div class="info-card"><h4>Niederschlag</h4><p>Mai ist relativ trocken: nur <strong>~5 Regentage</strong> im Monat. Oft kurze Schauer statt langer Regen. Regenjacke immer dabei — aber kein Grund zur Sorge!</p></div>
+    <div class="info-card"><h4>Beste Wandertage</h4><p>Statistisch: <strong>Montag &amp; Mittwoch</strong> haben die besten Chancen auf Sonnenschein Anfang Mai. Dienstag kann wechselhafter sein — ideal für Jasmund (Kreide leuchtet auch bei Wolken).</p></div>
+  </div>
+
+  <div class="sub-title" style="margin-top:28px;">Praktische Tipps</div>
+  <div class="info-grid section-anim">
+    <div class="info-card"><h4>Tanken &amp; Auto</h4><p><strong>Letzter Tankstopp in Stralsund</strong> vor der Brücke — Sprit auf Rügen bis 15 Cent teurer. Sellin &amp; Binz: Parkgebühren ab Mai. Bäderbus Linie 19 als Auto-Alternative nutzen.</p></div>
+    <div class="info-card"><h4>Bargeld</h4><p>Kleine Imbisse, Parkautomaten und der Bäderbus oft nur Bargeld. <strong>~60–80 € Bargeld</strong> mitnehmen. Geldautomaten in Binz und Bergen vorhanden.</p></div>
+    <div class="info-card"><h4>Skywalk vorbuchen</h4><p>nationalparkzentrum-koenigsstuhl.de · ca. 11 € p.P. Im Mai noch überschaubar — aber vorbuchen ist trotzdem empfohlen um Wartezeiten zu vermeiden.</p></div>
+    <div class="info-card"><h4>Komoot App</h4><p>Offline-Karte "Rügen" herunterladen — im Nationalpark Jasmund gibt es Funklöcher! Hochuferweg &amp; Kreidefelsen-Pfad sind auf Komoot perfekt kartiert.</p></div>
+    <div class="info-card"><h4>Kleidung</h4><p>Zwiebelprinzip: T-Shirt + Fleece + Windjacke. Feste Wanderschuhe Pflicht. Sonnencreme LSF 30+ (Strand reflektiert!). Mückenschutz für Waldbereiche abends.</p></div>
+    <div class="info-card"><h4>Romantik-Tipps</h4><p>Seebrücke Sellin abends beleuchtet · Vitt fast touristenfrei im Mai · Sonnenuntergang Kap Arkona · Strandkorb mieten in Binz · Fischsuppe am Hafen Vitt.</p></div>
+  </div>
+
+  <div class="sub-title" style="margin-top:28px;">To-Do Checkliste</div>
+  <div>
+    <div class="check-section-title">Vor der Abreise</div>
+    <div class="checklist">
+      <div class="check-item" id="rc1" onclick="toggleCheck(&#39;rc1&#39;)"><div class="check-box"><div class="check-tick"></div></div><span class="check-label">Skywalk Königsstuhl online vorbuchen (nationalparkzentrum-koenigsstuhl.de)</span><span class="check-tag" style="background:var(--coral-dim);color:var(--coral);">Wichtig</span></div>
+      <div class="check-item" id="rc2" onclick="toggleCheck(&#39;rc2&#39;)"><div class="check-box"><div class="check-tick"></div></div><span class="check-label">Mietwagen final bestätigen</span><span class="check-tag" style="background:var(--gold-dim);color:var(--gold);">Wichtig</span></div>
+      <div class="check-item" id="rc3" onclick="toggleCheck(&#39;rc3&#39;)"><div class="check-box"><div class="check-tick"></div></div><span class="check-label">Komoot App + Offline-Karte Rügen herunterladen</span><span class="check-tag" style="background:var(--teal-dim);color:var(--teal);">App</span></div>
+      <div class="check-item" id="rc4" onclick="toggleCheck(&#39;rc4&#39;)"><div class="check-box"><div class="check-tick"></div></div><span class="check-label">Bargeld ~60–80 € einpacken</span><span class="check-tag" style="background:var(--g1-dim);color:var(--g1);">Praktisch</span></div>
+      <div class="check-item" id="rc5" onclick="toggleCheck(&#39;rc5&#39;)"><div class="check-box"><div class="check-tick"></div></div><span class="check-label">Wanderschuhe + Regenjacke + Fleece einpacken</span><span class="check-tag" style="background:var(--g1-dim);color:var(--g1);">Pflicht</span></div>
+      <div class="check-item" id="rc6" onclick="toggleCheck(&#39;rc6&#39;)"><div class="check-box"><div class="check-tick"></div></div><span class="check-label">Lokal in Vitt reservieren (für Mittagessen Mi, 13. Mai)</span><span class="check-tag" style="background:var(--gold-dim);color:var(--gold);">Empfohlen</span></div>
+    </div>
+    <div id="progress-bar-wrap" style="margin-top:14px;background:var(--bg3);border-radius:8px;padding:12px 16px;">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+        <span style="font-size:11px;font-weight:600;color:var(--muted);">Fortschritt</span>
+        <span id="check-count" style="font-size:11px;font-weight:700;color:var(--g1);">0 / 6 erledigt</span>
+      </div>
+      <div style="height:6px;background:var(--faint);border-radius:3px;overflow:hidden;">
+        <div id="check-bar" style="height:100%;width:0%;background:var(--g1);border-radius:3px;transition:width 0.4s ease;"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- NOTFALL -->
+  <div class="sub-title" style="margin-top:28px;">Notfall-Infos</div>
+  <div class="emergency-grid section-anim">
+    <div class="emerg-card"><div class="emerg-lbl">Notruf EU</div><div class="emerg-num">112</div><div class="emerg-detail">Polizei, Feuerwehr, Rettung</div></div>
+    <div class="emerg-card"><div class="emerg-lbl">Polizei</div><div class="emerg-num">110</div><div class="emerg-detail">Nationale Polizei Deutschland</div></div>
+    <div class="emerg-card"><div class="emerg-lbl">ADAC Pannenhilfe</div><div class="emerg-num">0800 222 2222</div><div class="emerg-detail">Kostenlos 24/7 · Pannenhilfe auf der Insel</div></div>
+    <div class="emerg-card"><div class="emerg-lbl">Nächstes Krankenhaus</div><div class="emerg-num">Bergen auf Rügen</div><div class="emerg-detail">Krankenhaus Bergen: 03838 39-0 · ~25 min von Sellin</div></div>
+  </div>
+
+</div>
+</div>
+
+</main>
+
+<footer style="padding:0;text-align:left;">
+  <div style="max-width:1100px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr 1fr;gap:32px;padding:44px 48px 36px;">
+    <div>
+      <div style="font-size:10px;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;color:var(--muted);margin-bottom:12px;padding-bottom:8px;border-bottom:1px solid var(--border);">Route</div>
+      <div style="font-size:12px;color:var(--faint);line-height:2.0;">
+        Bergedorf HH<br>→ A1 → A20<br>→ Stralsund (Tanken!)<br>→ Rügenbrücke<br>→ Sellin<br>→ Bergedorf HH
+      </div>
+    </div>
+    <div>
+      <div style="font-size:10px;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;color:var(--muted);margin-bottom:12px;padding-bottom:8px;border-bottom:1px solid var(--border);">Zeitraum</div>
+      <div style="font-size:12px;color:var(--faint);line-height:2.0;">
+        10. – 15. Mai 2026<br>
+        5 Nächte · Sellin<br>
+        ~630 km gesamt<br>
+        3 Wandertouren<br>
+        Natur · Wandern · Romantik
+      </div>
+    </div>
+    <div>
+      <div style="font-size:10px;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;color:var(--muted);margin-bottom:12px;padding-bottom:8px;border-bottom:1px solid var(--border);">Budget</div>
+      <div style="font-size:12px;color:var(--faint);line-height:2.0;">
+        Unterkunft: 350 €<br>
+        Mietwagen: 265 €<br>
+        Benzin: ~70 €<br>
+        Aktivitäten: ~37 €<br>
+        Essen: ~200 €
+      </div>
+      <div style="margin-top:14px;font-family:&#39;Syne&#39;,sans-serif;font-size:20px;font-weight:800;color:var(--g1);letter-spacing:-0.02em;">~922 € zu zweit</div>
+      <div style="font-size:11px;color:var(--muted);margin-top:2px;">~461 € pro Person</div>
+    </div>
+  </div>
+  <div class="footer-quote">"Die Ostsee im Mai — Buchengrün, Kreideweiß, Meeresblau."</div>
+  <div class="footer-stops">
+    <span>Bergedorf</span>
+    <div class="footer-stop-line"></div><div class="footer-stop-dot"></div><div class="footer-stop-line"></div>
+    <span>Stralsund</span>
+    <div class="footer-stop-line"></div><div class="footer-stop-dot"></div><div class="footer-stop-line"></div>
+    <span>Sellin</span>
+    <div class="footer-stop-line"></div><div class="footer-stop-dot"></div><div class="footer-stop-line"></div>
+    <span>Rügen entdecken</span>
+    <div class="footer-stop-line"></div><div class="footer-stop-dot"></div><div class="footer-stop-line"></div>
+    <span>Bergedorf</span>
+  </div>
+</footer>
+
+<script>
+function showPage(name){
+  const current=document.querySelector('.page.active');
+  if(current)current.classList.remove('active');
+  const next=document.getElementById('page-'+name);
+  if(next)next.classList.add('active');
+  document.querySelectorAll('.stop-btn,.hero-tab,.nav-btn').forEach(b=>b.classList.remove('active'));
+  const idx={reiseplan:0,wandern:1,praktisch:2};
+  if(idx[name]!==undefined){
+    document.querySelectorAll('.stop-btn')[idx[name]]?.classList.add('active');
+    document.querySelectorAll('.hero-tab')[idx[name]]?.classList.add('active');
+    document.querySelectorAll('.nav-btn')[idx[name]]?.classList.add('active');
+  }
+  const activePage=document.getElementById('page-'+name);
+  if(activePage){
+    const top=activePage.getBoundingClientRect().top+window.pageYOffset-20;
+    window.scrollTo({top:Math.max(0,top),behavior:'smooth'});
+  }
+}
+
+function toggleCard(id){
+  const card=document.getElementById(id);
+  const body=card.querySelector('.stop-body');
+  const isOpen=card.classList.contains('open');
+  if(!isOpen){
+    card.classList.add('open');
+    body.style.display='block';
+    body.style.maxHeight='0';
+    body.style.opacity='0';
+    requestAnimationFrame(()=>{
+      body.style.transition='max-height 0.45s cubic-bezier(0.34,1.2,0.64,1),opacity 0.3s ease';
+      body.style.maxHeight='3000px';
+      body.style.opacity='1';
+    });
+  } else {
+    body.style.maxHeight='0';
+    body.style.opacity='0';
+    setTimeout(()=>{card.classList.remove('open');body.style.display='none';},350);
+  }
+}
+
+function toggleDay(id){
+  const card=document.getElementById(id);
+  const body=card.querySelector('.day-body');
+  const isOpen=card.classList.contains('open');
+  if(!isOpen){
+    card.classList.add('open');
+    body.style.display='block';
+    body.style.maxHeight='0';
+    body.style.opacity='0';
+    requestAnimationFrame(()=>{
+      body.style.transition='max-height 0.45s cubic-bezier(0.34,1.2,0.64,1),opacity 0.3s ease';
+      body.style.maxHeight='3000px';
+      body.style.opacity='1';
+    });
+  } else {
+    body.style.maxHeight='0';
+    body.style.opacity='0';
+    setTimeout(()=>{card.classList.remove('open');body.style.display='none';},350);
+  }
+}
+
+function toggleCheck(id){
+  const item=document.getElementById(id);
+  if(!item)return;
+  item.classList.toggle('done');
+  const all=document.querySelectorAll('.check-item');
+  const done=document.querySelectorAll('.check-item.done').length;
+  const bar=document.getElementById('check-bar');
+  const count=document.getElementById('check-count');
+  if(bar)bar.style.width=(done/all.length*100)+'%';
+  if(count)count.textContent=done+' / '+all.length+' erledigt';
+  const states={};
+  all.forEach(el=>states[el.id]=el.classList.contains('done'));
+  try{sessionStorage.setItem('checklist-ruegen',JSON.stringify(states));}catch(e){}
+}
+(function restoreChecklist(){
+  try{
+    const saved=JSON.parse(sessionStorage.getItem('checklist-ruegen')||'{}');
+    Object.entries(saved).forEach(([id,done])=>{
+      const el=document.getElementById(id);
+      if(el&&done)el.classList.add('done');
+    });
+    const done=document.querySelectorAll('.check-item.done').length;
+    const total=document.querySelectorAll('.check-item').length;
+    const bar=document.getElementById('check-bar');
+    const count=document.getElementById('check-count');
+    if(bar)bar.style.width=(done/total*100)+'%';
+    if(count)count.textContent=done+' / '+total+' erledigt';
+  }catch(e){}
+})();
+
+function toggleTheme(){
+  const body=document.body;
+  const btn=document.getElementById('themeToggle');
+  body.classList.toggle('light-mode');
+  if(btn)btn.innerHTML=body.classList.contains('light-mode')?'&#9728;':'&#9790;';
+  try{localStorage.setItem('theme-ruegen',body.classList.contains('light-mode')?'light':'dark');}catch(e){}
+}
+(function restoreTheme(){
+  try{
+    if(localStorage.getItem('theme-ruegen')==='light'){
+      document.body.classList.add('light-mode');
+      const btn=document.getElementById('themeToggle');
+      if(btn)btn.innerHTML='&#9728;';
+    }
+  }catch(e){}
+})();
+
+window.addEventListener('scroll',()=>{
+  const bar=document.getElementById('scrollBar');
+  if(!bar)return;
+  const total=document.documentElement.scrollHeight-window.innerHeight;
+  if(total>0)bar.style.width=(window.scrollY/total*100)+'%';
+},{passive:true});
+
+document.addEventListener('click',function(e){
+  const btn=e.target.closest('.stop-btn,.hero-tab,.nav-btn');
+  if(!btn)return;
+  const ripple=document.createElement('span');
+  ripple.className='ripple';
+  const rect=btn.getBoundingClientRect();
+  const size=Math.max(rect.width,rect.height);
+  ripple.style.cssText='width:'+size+'px;height:'+size+'px;left:'+(e.clientX-rect.left-size/2)+'px;top:'+(e.clientY-rect.top-size/2)+'px;';
+  btn.appendChild(ripple);
+  setTimeout(()=>ripple.remove(),500);
+});
+
+function animateCounter(el){
+  const target=parseInt(el.dataset.target);
+  const prefix=el.dataset.prefix||'';
+  const suffix=el.dataset.suffix||'';
+  const steps=60;const duration=1200;
+  let step=0;
+  const timer=setInterval(()=>{
+    step++;
+    const current=Math.min(Math.round(target/steps*step),target);
+    el.textContent=prefix+(current>=1000?current.toLocaleString('de-DE'):current)+suffix;
+    if(step>=steps){clearInterval(timer);el.textContent=prefix+(target>=1000?target.toLocaleString('de-DE'):target)+suffix;}
+  },duration/steps);
+}
+const counterObs=new IntersectionObserver(e=>{
+  e.forEach(x=>{
+    if(x.isIntersecting){
+      x.target.querySelectorAll('.count-anim').forEach((el,i)=>setTimeout(()=>animateCounter(el),i*150));
+      counterObs.unobserve(x.target);
+    }
+  });
+},{threshold:0.5});
+const sr=document.querySelector('.hero-stats-row');
+if(sr)counterObs.observe(sr);
+
+const io=new IntersectionObserver(e=>{
+  e.forEach(x=>{if(x.isIntersecting)x.target.classList.add('visible');});
+},{threshold:0.06});
+document.querySelectorAll('.section-anim').forEach(s=>io.observe(s));
+</script>
+
+</body></html>
